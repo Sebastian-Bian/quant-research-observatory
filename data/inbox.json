@@ -1,220 +1,220 @@
 {
- "checked": "2026-12-26T06:15:00+00:00",
+ "checked": "2026-12-26T06:23:17+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 22
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 39
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 5
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 9
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 18
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 6
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 40
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 9
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 34
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 12
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 31
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 33
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-26T06:15:00+00:00",
-   "last": "2026-12-26T06:15:00+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 52
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-26T06:05:37+00:00",
-   "last": "2026-12-26T06:05:37+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-26T06:15:00+00:00",
-   "last": "2026-12-26T06:15:00+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-26T06:15:00+00:00",
-   "last": "2026-12-26T06:15:00+00:00",
+   "checked": "2026-12-26T06:23:17+00:00",
+   "last": "2026-12-26T06:23:17+00:00",
    "count": 1
   }
  },
@@ -746,8 +746,8 @@
    "url": "https://doi.org/10.1111/jofi.70112",
    "authors": "FEDERICO M. BANDI, NICOLA FUSARI, ROBERTO RENÒ",
    "doi": "10.1111/jofi.70112",
-   "topic": "执行与微观结构",
-   "track": "P",
+   "topic": "期权与对冲",
+   "track": "Q",
    "market": "未识别",
    "asset": "期权",
    "methods": [],
@@ -912,7 +912,7 @@
    "doi": "",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "中国",
+   "market": "美国",
    "asset": "期权",
    "methods": [
     "校准"
@@ -1066,6 +1066,7 @@
    "market": "未识别",
    "asset": "债券与利率",
    "methods": [
+    "语言模型",
     "校准"
    ],
    "hints": [],
@@ -1445,7 +1446,7 @@
    "doi": "",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "美国",
+   "market": "欧洲",
    "asset": "期权",
    "methods": [
     "回归",
@@ -2049,7 +2050,7 @@
    "doi": "",
    "topic": "执行与微观结构",
    "track": "P",
-   "market": "中国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [
     "神经网络",
@@ -2170,7 +2171,7 @@
    "doi": "",
    "topic": "截面与因子",
    "track": "P",
-   "market": "美国",
+   "market": "未识别",
    "asset": "股票",
    "methods": [],
    "hints": [],
@@ -2366,24 +2367,6 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
-   "id": "fb41a485ba186138e4",
-   "source": "CFR",
-   "date": "2026-12-17",
-   "title": "Assessing the influence of buy now, pay later on online retail: consumer behaviour and financial implications",
-   "url": "https://doi.org/10.1108/cfri-07-2025-0485",
-   "authors": "Gema Albort-Morant, Doaa Herzallah, Francisco Liébana-Cabanillas, Arnold Japutra",
-   "doi": "10.1108/cfri-07-2025-0485",
-   "topic": "期权与对冲",
-   "track": "Q",
-   "market": "未识别",
-   "asset": "期权",
-   "methods": [],
-   "hints": [],
-   "priority": 3,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
    "id": "ec71131c34678dfe13",
    "source": "JBES",
    "date": "2026-12-17",
@@ -2463,6 +2446,26 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "4fd054a3718b2af9d6",
+   "source": "arXiv",
+   "date": "2026-12-17",
+   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+   "url": "https://arxiv.org/abs/2612.28838v1",
+   "authors": "Yuki Oda, Kiyoshi Izumi",
+   "doi": "",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "日本",
+   "asset": "债券与利率",
+   "methods": [
+    "语言模型"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
    "id": "43bb21a84610dee4f1",
    "source": "SIFIN",
    "date": "2026-12-17",
@@ -2511,7 +2514,7 @@
    "doi": "",
    "topic": "其他研究",
    "track": "待分",
-   "market": "中国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [
@@ -2541,24 +2544,6 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
-   "id": "4fd054a3718b2af9d6",
-   "source": "arXiv",
-   "date": "2026-12-17",
-   "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
-   "url": "https://arxiv.org/abs/2612.28838v1",
-   "authors": "Yuki Oda, Kiyoshi Izumi",
-   "doi": "",
-   "topic": "利率与信用",
-   "track": "交叉",
-   "market": "日本",
-   "asset": "债券与利率",
-   "methods": [],
-   "hints": [],
-   "priority": 2,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
    "id": "3876421b4cd8e1307c",
    "source": "FEDS",
    "date": "2026-12-17",
@@ -2573,6 +2558,24 @@
    "methods": [],
    "hints": [],
    "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "fb41a485ba186138e4",
+   "source": "CFR",
+   "date": "2026-12-17",
+   "title": "Assessing the influence of buy now, pay later on online retail: consumer behaviour and financial implications",
+   "url": "https://doi.org/10.1108/cfri-07-2025-0485",
+   "authors": "Gema Albort-Morant, Doaa Herzallah, Francisco Liébana-Cabanillas, Arnold Japutra",
+   "doi": "10.1108/cfri-07-2025-0485",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
@@ -3036,6 +3039,26 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "5d57bed29d25be7398",
+   "source": "arXiv",
+   "date": "2026-12-16",
+   "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+   "url": "https://arxiv.org/abs/2612.26143v1",
+   "authors": "Weiran Zhao, Ting Gao",
+   "doi": "",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "语言模型"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
    "id": "21f2da6f698bc1f50d",
    "source": "JBES",
    "date": "2026-12-16",
@@ -3088,24 +3111,6 @@
    ],
    "hints": [],
    "priority": 3,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
-   "id": "5d57bed29d25be7398",
-   "source": "arXiv",
-   "date": "2026-12-16",
-   "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
-   "url": "https://arxiv.org/abs/2612.26143v1",
-   "authors": "Weiran Zhao, Ting Gao",
-   "doi": "",
-   "topic": "统计与机器学习",
-   "track": "交叉",
-   "market": "未识别",
-   "asset": "未识别",
-   "methods": [],
-   "hints": [],
-   "priority": 2,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
@@ -3228,7 +3233,7 @@
    "topic": "统计与机器学习",
    "track": "交叉",
    "market": "美国",
-   "asset": "期权",
+   "asset": "股票",
    "methods": [
     "回归"
    ],
@@ -3727,10 +3732,10 @@
    "url": "https://doi.org/10.1287/mnsc.2024.05263",
    "authors": "Xiaoxiao Wang, Jinyang Zheng",
    "doi": "10.1287/mnsc.2024.05263",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "跨市场与宏观",
+   "track": "P",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -3747,7 +3752,7 @@
    "doi": "",
    "topic": "跨市场与宏观",
    "track": "P",
-   "market": "美国",
+   "market": "未识别",
    "asset": "外汇",
    "methods": [
     "事件研究"
@@ -5580,10 +5585,10 @@
    "url": "https://doi.org/10.1111/jofi.70105",
    "authors": "GARY B. GORTON, CHASE P. ROSS, SHARON Y. ROSS",
    "doi": "10.1111/jofi.70105",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "截面与因子",
+   "track": "P",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "债券与利率",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -5600,7 +5605,7 @@
    "doi": "10.1093/rof/rfag057",
    "topic": "跨市场与宏观",
    "track": "P",
-   "market": "中国",
+   "market": "未识别",
    "asset": "外汇",
    "methods": [],
    "hints": [],
@@ -5637,7 +5642,7 @@
    "topic": "跨市场与宏观",
    "track": "P",
    "market": "中国",
-   "asset": "期权",
+   "asset": "外汇",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -6027,7 +6032,7 @@
    "doi": "10.1111/jofi.70057",
    "topic": "其他研究",
    "track": "待分",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -9629,24 +9634,6 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
-   "id": "8d465ee45b5353eb96",
-   "source": "MS",
-   "date": "2026-11-30",
-   "title": "Data-Innovation Complementarity and Firm Growth",
-   "url": "https://doi.org/10.1287/mnsc.2025.05255",
-   "authors": "Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh",
-   "doi": "10.1287/mnsc.2025.05255",
-   "topic": "期权与对冲",
-   "track": "Q",
-   "market": "美国",
-   "asset": "期权",
-   "methods": [],
-   "hints": [],
-   "priority": 3,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
    "id": "6573777918ec3c123b",
    "source": "MS",
    "date": "2026-11-30",
@@ -9654,10 +9641,10 @@
    "url": "https://doi.org/10.1287/mnsc.2025.02654",
    "authors": "Dinara Akchurina, Avi Goldfarb",
    "doi": "10.1287/mnsc.2025.02654",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "截面与因子",
+   "track": "P",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -9754,6 +9741,24 @@
    "hints": [],
    "priority": 1,
    "abstract": false,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "8d465ee45b5353eb96",
+   "source": "MS",
+   "date": "2026-11-30",
+   "title": "Data-Innovation Complementarity and Firm Growth",
+   "url": "https://doi.org/10.1287/mnsc.2025.05255",
+   "authors": "Anastassia Fedyk, Orlando Gomes, Roxana Mihet, Kumar Rishabh",
+   "doi": "10.1287/mnsc.2025.05255",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
@@ -11032,7 +11037,7 @@
    "topic": "统计与机器学习",
    "track": "交叉",
    "market": "美国",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
    "priority": 2,
@@ -12430,7 +12435,7 @@
    "doi": "10.1016/j.jfineco.2026.104378",
    "topic": "利率与信用",
    "track": "交叉",
-   "market": "美国",
+   "market": "未识别",
    "asset": "债券与利率",
    "methods": [],
    "hints": [],
@@ -13921,6 +13926,24 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "d3ad11407896eadc3f",
+   "source": "NBER",
+   "date": "2026-11",
+   "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains",
+   "url": "https://doi.org/10.3386/w36077",
+   "authors": "Jie Bai, Lauren Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+   "doi": "10.3386/w36077",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 0,
+   "abstract": false,
+   "seen": "2026-12-26T06:23:17+00:00"
+  },
+  {
    "id": "d1f3d9708d1f33a48b",
    "source": "NBER",
    "date": "2026-11",
@@ -14173,24 +14196,6 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
-   "id": "06fcb49f33c63c1e87",
-   "source": "NBER",
-   "date": "2026-11",
-   "title": "The Innovation Engel Curve",
-   "url": "https://doi.org/10.3386/w35995",
-   "authors": "Vasco Carvalho, Nir Jaimovich, Sergio Rebelo",
-   "doi": "10.3386/w35995",
-   "topic": "其他研究",
-   "track": "待分",
-   "market": "未识别",
-   "asset": "未识别",
-   "methods": [],
-   "hints": [],
-   "priority": 0,
-   "abstract": false,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
    "id": "a20cb0329dcf8e65aa",
    "source": "JFMk",
    "date": "2026-10-30",
@@ -14313,7 +14318,7 @@
    "doi": "10.1137/25m1792761",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "美国",
+   "market": "未识别",
    "asset": "期权",
    "methods": [],
    "hints": [],
@@ -15398,13 +15403,13 @@
    "url": "https://doi.org/10.1108/cfri-03-2025-0170",
    "authors": "Imdadullah Hidayat-ur-Rehman",
    "doi": "10.1108/cfri-03-2025-0170",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "其他研究",
+   "track": "待分",
    "market": "全球",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
-   "priority": 3,
+   "priority": 1,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
@@ -15722,7 +15727,7 @@
    "doi": "10.1137/25m1808210",
    "topic": "组合与配置",
    "track": "P",
-   "market": "美国",
+   "market": "全球",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -16314,10 +16319,10 @@
    "url": "https://doi.org/10.1111/jofi.70087",
    "authors": "YARON LEVI, SHLOMO BENARTZI",
    "doi": "10.1111/jofi.70087",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "统计与机器学习",
+   "track": "交叉",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [
     "基准"
@@ -16812,7 +16817,7 @@
    "doi": "10.1111/jofi.13354",
    "topic": "其他研究",
    "track": "待分",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -17689,7 +17694,7 @@
    "doi": "10.1111/mafi.70058",
    "topic": "其他研究",
    "track": "待分",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -17777,10 +17782,10 @@
    "url": "https://doi.org/10.1108/cfri-07-2025-0470",
    "authors": "Ha Vy Nguyen, Ngoc Kim Ngan Le, Thi Hoang Trang Nguyen, Ngoc My Tran, Gia Thai Phu, Ngan Thanh Nguyen, Khoi Minh Nguyen",
    "doi": "10.1108/cfri-07-2025-0470",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "截面与因子",
+   "track": "P",
    "market": "中国",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -18566,7 +18571,7 @@
    "doi": "10.1137/24m171334x",
    "topic": "跨市场与宏观",
    "track": "P",
-   "market": "美国",
+   "market": "未识别",
    "asset": "债券与利率",
    "methods": [],
    "hints": [
@@ -19505,10 +19510,10 @@
    "url": "https://doi.org/10.1108/cfri-07-2025-0490",
    "authors": "Monia Gruber, Maria Jose Roa",
    "doi": "10.1108/cfri-07-2025-0490",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "截面与因子",
+   "track": "P",
    "market": "全球",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [],
    "priority": 3,
@@ -19903,7 +19908,7 @@
    "doi": "10.1137/25m1774069",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -20047,7 +20052,7 @@
    "doi": "10.1137/25m1828791",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "美国",
+   "market": "未识别",
    "asset": "期权",
    "methods": [],
    "hints": [],
@@ -20234,7 +20239,7 @@
    "topic": "统计与机器学习",
    "track": "交叉",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [
     "机器学习",
     "工具变量"
@@ -20765,7 +20770,7 @@
    "doi": "10.1016/j.finmar.2026.101070",
    "topic": "其他研究",
    "track": "待分",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [],
    "hints": [],
@@ -20863,7 +20868,7 @@
    "topic": "利率与信用",
    "track": "交叉",
    "market": "欧洲",
-   "asset": "期权",
+   "asset": "债券与利率",
    "methods": [],
    "hints": [
     "稳健性"
@@ -21215,10 +21220,10 @@
    "url": "https://doi.org/10.1093/jjfinec/nbag008",
    "authors": "Menelaos Karanasos, Yongdeng Xu, Stavroula Yfanti, Constantin Zopounidis",
    "doi": "10.1093/jjfinec/nbag008",
-   "topic": "期权与对冲",
-   "track": "Q",
+   "topic": "风险与波动",
+   "track": "交叉",
    "market": "未识别",
-   "asset": "期权",
+   "asset": "未识别",
    "methods": [],
    "hints": [
     "实证"
@@ -21709,7 +21714,7 @@
    "doi": "10.1007/s00780-026-00590-y",
    "topic": "期权与对冲",
    "track": "Q",
-   "market": "美国",
+   "market": "欧洲",
    "asset": "期权",
    "methods": [],
    "hints": [],
@@ -21880,7 +21885,7 @@
    "doi": "10.1007/s00780-026-00585-9",
    "topic": "执行与微观结构",
    "track": "P",
-   "market": "美国",
+   "market": "未识别",
    "asset": "未识别",
    "methods": [
     "订单簿",
