@@ -35,6 +35,10 @@ def validate(cards):
             raise ValueError(f"Incomplete card {p.get('id')}")
         if not re.fullmatch("[a-z0-9-]+", p["id"]) or p["id"] in ids:
             raise ValueError(p["id"])
+        if "evidenceUrl" in p:
+            u = urlparse(p["evidenceUrl"])
+            if u.scheme != "https" or not u.hostname:
+                raise ValueError("Invalid evidence URL")
         ids.add(p["id"])
         doi = p["doi"].lower()
         if doi:

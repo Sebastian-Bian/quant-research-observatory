@@ -67,7 +67,11 @@ def classify(title, abstract, key):
         if result:
             break
     for field, table in (("market", MARKETS), ("asset", ASSETS)):
-        result[field] = next(iter(matches(table, corpus)), "未识别")
+        result[field] = next(iter(matches(table, title) or matches(table, abstract)), "未识别")
+    if key == "HKEX":
+        result.update(market="中国香港", topic="市场规则与监管", track="待分")
+    if key == "BOJ" and result["market"] == "未识别":
+        result["market"] = "日本"
     methods = matches(METHODS, corpus)[:4]
     hints = matches(CHECKS, corpus)[:4]
     # Triage by visibility, relevance and concrete evidence cues, never investment quality.

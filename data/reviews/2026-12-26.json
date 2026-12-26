@@ -1,0 +1,29 @@
+[
+  {
+    "id":"aggregated-equity-premium",
+    "oversight": "有接收记录", "oversightNote": "INFORMS 在摘要后的接收说明中列明金融方向接收编辑 Kay Giesecke。","title":"The Aggregated Equity Risk Premium","zh":"先预测个股再聚合，能改善市场风险溢价预测吗？","date":"2026-12-24",
+    "authors":"Vitor Azevedo, Christoph Riedersberger, Mihail Velikov","venue":"Management Science","url":"https://doi.org/10.1287/mnsc.2025.01613","doi":"10.1287/mnsc.2025.01613","status":"期刊论文","track":"P","market":"待核实","asset":"股票","topic":"股票风险溢价",
+    "question":"预测整个市场时，先将公司特征取平均，是否过早丢掉了个股收益对宏观状态的不同反应？",
+    "baseline":"先汇总公司层面的解释变量再预测市场。另以历史平均风险溢价检验预测误差，以买入并持有检验配置价值。",
+    "method":"将发表后可用的公司特征与宏观变量一并输入复杂度不同的神经网络，得到个股收益预测后再汇总。核心区别是非线性映射与聚合的先后顺序。",
+    "delta":"作者报告 2000–2021 年的样本外 R² 为 2.74%，相关择时收益改善集中于下行期和高摩擦阶段。应先拆分聚合次序与模型复杂度各自的贡献。",
+    "limit":"未核对全文中个股权重、宏观数据修订、交易时点和费用。下行期的集中贡献可能依赖少数危机，不能据此推断下一轮市场择时有效。",
+    "use":"连接截面选股与市场状态研究。先检查聚合信号能否改善风险预算或回撤控制，再测试方向性配置。",
+    "test":"同一历史成分池、同一时点数据与相同调参预算，交叉比较线性和非线性模型、预测前和预测后聚合。报告对历史均值的样本外 R²、逐次剔除危机期的结果及次日可成交净效用。",
+    "locator":"INFORMS 在线论文摘要、接收与补充材料说明。R² 记号另与科隆大学 The Aggregated Equity Risk Premium 研讨摘要核对。","scope":"摘要",
+    "scores":[4,3,1,1,1],"why":"先预测后聚合直接改变现有实验，有明确区间与预测基准。正式摘要列出了接收编辑与数据入口，未下载检查覆盖与授权。","evidenceUrl":"https://wisostat.uni-koeln.de/sites/statistik/abstracts/abstract_vitor_azevedo.pdf"
+  },
+  {
+    "id":"robust-growth-ergodicity","title":"Stochastic Factors can Matter: Improving Robust Growth Under Ergodicity","zh":"当价差漂移未知，额外的随机因子值得用吗？","date":"2026-12-25",
+    "authors":"Bálint Binkert, David Itkin, Paul Mangers Bastian, Josef Teichmann","venue":"Mathematical Finance","url":"https://doi.org/10.1111/mafi.70072","doi":"10.1111/mafi.70072","status":"期刊论文","track":"P","market":"理论","asset":"多资产","topic":"稳健组合",
+    "question":"配对交易的价差漂移难以估计。如果额外因子的动态可以相信，投资者能否提高最坏情形下的长期增长率？",
+    "baseline":"前作连因子 Y 的动态也允许遭遇最坏情形，稳健持仓只依赖价差 X。本文收窄模型集合，固定 Y 的动态，同时保留 X 的漂移不确定性。",
+    "method":"固定联合波动结构与长期遍历密度。解偏微分方程刻画持仓并构造最坏情形模型。在均值回复的配对交易算例中，把两种策略分别放到两个模型集合的最坏情形中测试。",
+    "delta":"预印本图 1 附近的模拟显示，在因子动态假设成立时，使用因子的长期增长率优势约为 0.20。换到较宽模型集合的最坏情形，使用因子的增长率约为 −0.06，无因子策略约为 0.14。",
+    "limit":"这里比较的是特定参数下的年化对数增长率。优势来自额外的模型约束。若因子动态设错，改进可能反向。数值来自预印本，尚未逐项比对期刊终稿。",
+    "use":"为价差模型增加一项是否信任因子动态的压力测试。先证明状态变量确实影响价差，再评估扩大模型自由度的收益。",
+    "test":"先按式 (43) 复算两策略、两环境的增长率矩阵，使用相同随机扰动。逐步削弱 Y 对 X 的预测力，记录两策略增长率之差变号时的参数及换手成本。",
+    "locator":"期刊摘要核对设定和结论，作者预印本 arXiv:2512.24906v1 第 19–22 页，式 (41)–(43)、图 1 和图 2 核对算例。","scope":"全文",
+    "scores":[3,3,2,2,1],"why":"有明确的模型集合对照和反转算例，参数可定位。未检验真实价差的遍历性，也未复算或验证执行成本。","evidenceUrl":"https://arxiv.org/pdf/2512.24906v1#page=21"
+  }
+]

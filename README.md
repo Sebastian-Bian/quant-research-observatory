@@ -15,7 +15,7 @@ A Chinese-language research observatory for empirical finance, mathematical fina
 |10–13 Q 定价|在给定计价单位和模型下，怎样复制、定价并检查误差？|一期复制账本、无套利检查与网格收敛表|
 |14–16 交叉|如何在现实路径上检验对冲、迁移到另一市场并复现？|失效条件、最小实验、差异报告和停止判据|
 
-初始版本有 21 张期刊研究卡，其中 15 张核对过正文关键位置，6 张仅核对摘要。均为 AI 辅助初评，未做独立复现。建议从下面三篇提出自己的反证。
+初始版本有 23 张期刊研究卡，其中 16 张核对过正文关键位置（含标注版本的作者稿），7 张仅核对摘要。均为 AI 辅助初评，未做独立复现。可在精选文库按“审稿线索”筛选，区分原文提到审稿人、记录接收信息和待查三种状态。建议从下面三篇提出自己的反证。
 
 - [把交易成本写进机器学习的组合目标](https://sebastian-bian.github.io/quant-research-observatory/#paper/implementable-frontier)　冻结预测，单独替换组合目标，净改善还剩多少？
 - [469 个 A 股异象的复制](https://sebastian-bian.github.io/quant-research-observatory/#paper/china-anomaly-replication)　分组断点、权重和多重检验分别改变多少结论？
@@ -31,7 +31,7 @@ A Chinese-language research observatory for empirical finance, mathematical fina
 - [arXiv](https://arxiv.org/list/q-fin/recent) 按提交时间取最近 100 条。其他来源读取公开 RSS 或 RDF 窗口。按 DOI、稳定链接或去版本号的 arXiv 编号去重。每源保留最近 100 条，arXiv 保留 250 条。预印本到期刊的版本关系需手查。RSS 提供最近收录的 80 条候选。
 - 分类从题名和可见摘要提取方法、市场和验证词，公开仓库不保存摘要全文。初筛总分 0–6，指检索优先度。关键词可能误判，多市场记录只显示一个机器标签。页面附带研究建议，未核实的增量保持待查。每日变化不等于每日新增有效证据。另有 [23 个手查入口](data/manual.json)。付费库、会议、机构内部研究与监管细则无法全覆盖。
 
-**逐篇研读。** 打开原文后，按[评审手册](docs/review.md)记录版本、证据位置、比较对象、增量、局限与可执行实验。自动抓取不会给出未经核实的论文结论。首批卡在 [P](data/p.json)、[Q](data/q.json) 和[近期专题](data/spotlight.json)。后续按同一格式将对象数组放入 `data/reviews/YYYY-MM-DD.json`。有否决项时设置 `hold` 为具体理由。构建会检查 ID、DOI、网址、阅读范围和评分，并将已研读 DOI 从候选列表移除。每次更新应对照原文核查数字、许可、修订和相反证据。
+**逐篇研读。** 打开原文后，按[评审手册](docs/review.md)记录版本、证据位置、比较对象、增量、局限与可执行实验。自动抓取不会给出未经核实的论文结论。首批卡在 [P](data/p.json)、[Q](data/q.json)、[近期专题](data/spotlight.json)和[更新记录](data/reviews)。后续按同一格式将对象数组放入 `data/reviews/YYYY-MM-DD.json`。有否决项时设置 `hold` 为具体理由。构建会检查 ID、DOI、网址、阅读范围和评分，并将已研读 DOI 从候选列表移除。每次更新应对照原文核查数字、许可、修订和相反证据。
 
 ## 复现、测试与维护
 

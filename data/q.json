@@ -1,6 +1,7 @@
 [
   {
     "id": "skew-stickiness",
+    "oversight": "提及审稿人", "oversightNote": "SIAM 出版页致谢提及匿名审稿人，History 栏列明 2026 年 10 月 12 日接收。",
     "title": "Short Communication: On the Skew Stickiness Ratio",
     "zh": "波动率偏斜如何随标的价格变动？",
     "date": "2026-12-17",
@@ -131,6 +132,7 @@
   },
   {
     "id": "rough-gamma",
+    "oversight": "有接收记录", "oversightNote": "Springer 出版页的文章历史显示 2023 年 9 月 28 日收稿，2025 年 2 月 11 日接收。",
     "title": "Gamma hedging and rough paths",
     "zh": "波动率模型可能错，Gamma 对冲还能复制支付吗？",
     "date": "2025-09-16",

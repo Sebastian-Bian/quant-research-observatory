@@ -19,6 +19,7 @@ const icons = {
 function icon(name,size=18,fill=false){
   return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill||name==="github"?"currentColor":"none"}" stroke="currentColor" stroke-width="${name==="github"?0:1.85}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 }
+for(const p of cards) p.oversight ||= "待查审稿记录";
 const nav = {home:"研究总览",library:"前沿文库",learn:"学习路径",review:"评审体系",sources:"信息源",saved:"我的收藏"};
 const directions={P:"P 实证",Q:"Q 定价","交叉":"P × Q","待分":"待分","共通":"共通"};
 const src = Object.fromEntries(sources.map(s=>[s.key,s]));
@@ -148,13 +149,14 @@ function home(){
   const ok=sources.filter(s=>s.ok).length;
   const late=Date.now()-Date.parse(synced)>12*3600000;
   const health=late?"同步延迟":ok===sources.length?"监测正常":ok?"部分源延迟":"同步异常";
-  const notable=["implementable-frontier","zero-day-pricing","fomc-currency-exposures","china-anomaly-replication","forecast-static-hedge","retail-limit-orders"];
-  const ranking=[...new Set([...notable.map(k=>byId.get(k)).filter(Boolean),...cards.toSorted((a,b)=>b.date.localeCompare(a.date))])];
+  const newest=cards.filter(p=>!p.hold).sort((a,b)=>b.date.localeCompare(a.date));
+  const notable=["implementable-frontier",newest.find(p=>p.track==="Q")?.id,newest.find(p=>p.track==="交叉")?.id,...newest.slice(0,2).map(p=>p.id),"china-anomaly-replication","forecast-static-hedge","retail-limit-orders"];
+  const ranking=[...new Set([...notable.map(k=>byId.get(k)).filter(p=>p&&!p.hold),...newest])];
   const seenSources=new Map();
   const latest=items.filter(p=>{
     if(p.priority<2)return false;
     const n=seenSources.get(p.source)||0;
-    seenSources.set(p.source,n+1);return n<2;
+    seenSources.set(p.source,n+1);return n<(src[p.source].kind==="期刊题录"?2:1);
   }).slice(0,7);
   $("#main").innerHTML=`
   <section class="hero"><canvas id="surface" aria-hidden="true"></canvas>
@@ -199,7 +201,7 @@ function library(view,sourceKey){
   <div class="between">${trackbar("track",raw?{...tNames,"待分":"待分"}:tNames,"all")}
   <label class="search">${icon("search",18)}<input id="query" type="search" aria-label="搜索文库" placeholder="搜标题、作者、方法、DOI…" autocomplete="off"></label></div>
   <div class="filters">${select("market","全部市场",unique("market"))}${select("asset","全部资产",unique("asset"))}${select("topic","全部主题",unique("topic"))}
-  ${raw?select("source","全部来源",unique("source"))+select("kind","出版类型",[...new Set(entries.map(p=>src[p.source].kind))]):select("scope","阅读范围",["全文","摘要"])+select("level","研读价值",unique("level"))}
+  ${raw?select("source","全部来源",unique("source"))+select("kind","出版类型",[...new Set(entries.map(p=>src[p.source].kind))]):select("scope","阅读范围",["全文","摘要"])+select("level","研读价值",unique("level"))+select("oversight","审稿线索",unique("oversight"))}
   <button class="textlink" id="reset">清除筛选</button></div></div>
   <div class="between stats"><span id="count" aria-live="polite"></span><select data-filter="sort" aria-label="排序">${kinds.map(x=>`<option value="${x}">${sortNames[x]}</option>`).join("")}</select></div>
   <div id="results" class="inset"></div><button class="more" id="more">加载更多 ${icon("arrow",16)}</button></section>`;
@@ -245,7 +247,7 @@ function learn(){
   ${ext(repo+"/blob/main/docs/learning.md#"+route(u.id),"展开完整课程")}</div></div>
   </details>`).join("")}</section></div>
   <aside>
-  <div class="panel pad prose"><h3>第一周，先做两次练习</h3><p>第一次用 60 分钟完成闭卷诊断，圈出无法解释的步骤。第二次用 45 分钟独立画一条数据时间轴，再复算一笔未成交订单的机会成本。</p><p>一周后换一组参数重做，不看 AI 的推导。</p></div>
+  <div class="panel pad prose"><h3>第一周，先做两次练习</h3><p>第一次用 45 分钟做 A–D 题，圈出无法解释的步骤。第二次用 45 分钟做 E、F 两题，从空白脚本复算一道错题，再解释一个能使结论反转的条件。</p><p>一周后换一组参数重做，不看 AI 的推导。</p></div>
   <div class="panel pad prose"><h3>按问题选择路线</h3><p><b>共通 01–04</b><br>逻辑、投影、信息时点与统计推断。</p><p><b>P 实证 05–09</b><br>预测、验证、因果、组合、执行。</p>
   <p><b>Q 定价 10–13</b><br>复制、随机分析、数值方法与曲面。</p>
   <p><b>交叉 14–16</b><br>对冲、跨市场迁移与独立复现。</p></div>
@@ -303,7 +305,7 @@ function readingUnit(p){
   if(p.source==="HKEX")return ["15","核对规则版本、生效时间、适用证券和豁免条款。个案处分不能直接外推到整个市场。"];
   if(p.source==="BOJ")return ["15","先辨认统计发布、交易安排或研究报告，再核对发布时间和数据修订。"];
   if(p.zh){
-    const rec={"implementable-frontier":"08","zero-day-pricing":"13","skew-stickiness":"13","option-filter-lookahead":"03","retail-limit-orders":"09","empirical-asset-pricing-ml":"06","china-anomaly-replication":"04","global-factor-replication":"15","heston-1993":"11","importance-sampling-nn":"12","local-vol-rates":"12","fomc-currency-exposures":"15"};
+    const rec={"aggregated-equity-premium":"06","robust-growth-ergodicity":"08","implementable-frontier":"08","zero-day-pricing":"13","skew-stickiness":"13","option-filter-lookahead":"03","retail-limit-orders":"09","empirical-asset-pricing-ml":"06","china-anomaly-replication":"04","global-factor-replication":"15","heston-1993":"11","importance-sampling-nn":"12","local-vol-rates":"12","fomc-currency-exposures":"15"};
     return [rec[p.id]||({P:"05",Q:"11","交叉":"14"})[p.track]];
   }
   return advice[p.topic]||["16","先确定主张、对照和可推翻结论的观察，再评估是否值得复现。"];
@@ -312,11 +314,12 @@ function block(t,v,tint=false){
   return `<section class="${tint?"tint":"block"}"><h3>${t}</h3><p>${esc(v)}</p></section>`;
 }
 function reviewBody(p){
-  return `<div class="tags">${chips([p.status,p.scope==="全文"?"正文核对":"仅摘要",p.market,p.asset,p.topic])}</div>
+  return `<div class="tags">${chips([p.status,p.oversight,p.scope==="全文"?"正文核对":"仅摘要",p.market,p.asset,p.topic])}</div>
   ${block("研究问题",p.question)}${block("比较基准",p.baseline)}${block("方法与识别",p.method)}
   ${block("相对基准的增量",p.delta,true)}${block("证据边界",p.limit)}${block("可以用在哪里",p.use)}
   ${block("建议的复核实验",p.test,true)}${block("原文证据位置",p.locator)}
-  <p class="small">“正文核对”仅指查阅了相关段落、公式或表格。AI 辅助初评，未独立复算或认证外审记录。</p>
+  ${block("出版与审稿线索",p.oversightNote||"已识别期刊出处，未核实本篇的独立审稿记录。")}
+  <p class="small">提及审稿人或接收编辑不代表公开了审稿报告。“正文核对”仅指查阅了相关段落、公式或表格。AI 辅助初评，未独立复算或认证外审记录。</p>
   <div class="between sectionline" style="padding-top:19px;margin-top:19px">${gradeLine(p)}${jump("review","查看量表")}</div>
   <div class="scoregrid">${criteria.map((t,i)=>`<div>${t}<b>${p.scores[i]} / 4</b></div>`).join("")}</div>
   <p class="muted">${esc(p.why)}</p>${p.hold?block("暂停原因",p.hold):""}`;
@@ -338,7 +341,7 @@ function showPaper(id){
   dialog.innerHTML=`<div class="dialogbar"><div class="byline">${badge(p.track)} ${p.zh?"精选研读":"待核查"} · ${yearDate(p.date)}</div>${mark(p)}<button class="save" aria-label="关闭" id="close">${icon("close",20)}</button></div>
   <div class="dialogbody"><h2 id="paper-title">${esc(p.zh||p.title)}</h2>
   ${p.zh?`<p>${esc(p.title)}</p>`:""}<p class="muted">${esc(intro)}${p.authors?" · "+esc(p.authors):""}</p>
-  <div class="actions">${ext(p.url,"查看原文","btn")}${jump("learn/"+unit,"配套学习 · "+unit,"outline")}</div>
+  <div class="actions">${ext(p.url,"查看原文","btn")}${p.evidenceUrl?ext(p.evidenceUrl,"补充证据","outline"):""}${jump("learn/"+unit,"配套学习 · "+unit,"outline")}</div>
   ${p.zh?reviewBody(p):autoBody(p)}
   <details ${local.notes[id]?"open":""}><summary>我的复核笔记</summary>
   <p class="small">输入时自动保存在当前浏览器。可从“我的收藏”导出全部记录。</p>

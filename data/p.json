@@ -27,6 +27,7 @@
   },
   {
     "id": "fomc-currency-exposures",
+    "oversight": "提及审稿人", "oversightNote": "论文致谢列明编辑 Clemens Sialm 和两位匿名审稿人。",
     "title": "U.S. Interest Rate Surprises and Currency Returns",
     "zh": "拆分美联储公告中的政策冲击和信息冲击",
     "date": "2026-12-10",
@@ -105,6 +106,7 @@
   },
   {
     "id": "retail-limit-orders",
+    "oversight": "提及审稿人", "oversightNote": "论文致谢列明编辑 Jun Pan、匿名副编辑和匿名审稿人。",
     "title": "Retail limit orders",
     "zh": "算上未成交机会成本，限价单还占优吗？",
     "date": "2025-10-07",
@@ -131,6 +133,7 @@
   },
   {
     "id": "china-anomaly-replication",
+    "oversight": "提及审稿人", "oversightNote": "香港理工大学收录的接收稿首页致谢中提到匿名审稿人的反馈。",
     "title": "Replicating and Digesting Anomalies in the Chinese A-Share Market",
     "zh": "469 个 A 股异象中，多少经得住分组与权重变化？",
     "date": "2023-12-07",
@@ -209,6 +212,7 @@
   },
   {
     "id": "time-series-momentum",
+    "oversight": "提及审稿人", "oversightNote": "期刊全文第 9 条脚注说明，作者应审稿人要求补充了样本外研究。",
     "title": "Time series momentum",
     "zh": "一份合约自身的过去收益能预示后续方向吗？",
     "date": "2011-12-11",

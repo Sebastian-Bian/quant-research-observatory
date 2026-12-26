@@ -11,7 +11,9 @@
 |预印本、会议稿|保留版本号和时间，寻找同文发表版、复现及相反证据|仓储审核等同学术同行评审|
 |交易所规则、数据字典、代码|只给其直接说明的规则、字段或执行语义作证。记录生效日与适用市场|能代替论文的效果检验|
 
-数据库里的“期刊题录”只是 Crossref 返回的期刊元数据。精选的“期刊论文”要求核对发表版本，仍不单独认证每篇的外审过程。若只有未核实的外审说法，保持未知。优先对照 [JF 的研究与数据政策](https://afajof.org/submissions/)、[Crossref 更新数据说明](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) 和出版商页面。题目相似的预印本和发表版应逐项比较样本期、变量、主要表格及结论。不能累计两份独立证据。
+数据库里的“期刊题录”只是 Crossref 返回的期刊元数据。精选的“期刊论文”要求核对发表版本，仍不单独认证每篇的外审过程。若只有未核实的外审说法，保持未知。优先对照 [JF 的研究与数据政策](https://afajof.org/wp-content/uploads/JF_Submission_Guidelines.pdf)、[Crossref 更新数据说明](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) 和出版商页面。题目相似的预印本和发表版应逐项比较样本期、变量、主要表格及结论。不能累计两份独立证据。
+
+可查 [RFS 对作者与审稿人的要求](https://academic.oup.com/rfs/pages/Instructions_To_Authors)和 [Review of Finance 的投稿说明](https://academic.oup.com/rof/pages/General_Instructions)。站内文章级筛选中，“提及审稿人”要求原文致谢、脚注或正式审稿资料直接指向审稿过程。“有接收记录”要求能定位接收日期或接收编辑。“待查审稿记录”包括仅能确认发表出处的论文。三类都不能证明审稿人核验过代码。
 
 **阅读范围**分成题录、摘要、全文。摘要只能支持其明确陈述。全文要标表号、公式或小节，另记未读的附录。任何范围都不能直接标成“独立复现”。复现至少要有公开可检查的环境、输入来源、代码版本、差异解释与运行记录。AI 生成的研读卡是初评，网站没有声称请到外部专家。
 
