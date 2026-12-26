@@ -1,0 +1,163 @@
+[
+  {
+    "name": "中国证监会规章库",
+    "url": "https://www.csrc.gov.cn/csrc/c106256/fg.shtml",
+    "focus": "核对规章版本及施行日，另查交易所细则。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每周"
+  },
+  {
+    "name": "上交所 · 股票交易规则",
+    "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/exchange/",
+    "focus": "核对申报和撮合约束，历史回测需查旧版。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每周"
+  },
+  {
+    "name": "上交所 · 研究报告",
+    "url": "https://www.sse.com.cn/aboutus/research/report/",
+    "focus": "股票期权市场年报与产品结构，数据有时滞。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每季"
+  },
+  {
+    "name": "深交所 · 业务收费",
+    "url": "https://www.szse.cn/marketServices/deal/payFees/index.html",
+    "focus": "区分品种、计费方向和减免，另计佣金与冲击。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "深交所 · 证券市场导报",
+    "url": "https://zqscdb.szse.cn/cn/",
+    "focus": "中文资本市场实证，逐篇查样本和识别假设。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "上期所 · 交易与结算规则",
+    "url": "https://www.shfe.com.cn/regulation/exchangerules/rules/",
+    "focus": "商品期货结算与交易框架，另查分品种调整。",
+    "region": "中国大陆",
+    "frequency": "手查 · 每周"
+  },
+  {
+    "name": "中债 · 国债及其他债券收益率曲线",
+    "url": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?locale=cn_zh",
+    "focus": "比较人民币利率期限和信用利差，注意日终发布时间。",
+    "region": "中国大陆",
+    "frequency": "手查 · 研究日"
+  },
+  {
+    "name": "港交所 · 互联互通标的名单",
+    "url": "https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks/View-All-Eligible-Securities?sc_lang=en",
+    "focus": "核对沪深港通可买卖和只可卖出名单，保留历史变动。",
+    "region": "中国香港",
+    "frequency": "手查 · 调仓前"
+  },
+  {
+    "name": "香港金管局 · 研究备忘录",
+    "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/research/research-memorandums/",
+    "focus": "香港和亚太金融稳定专题，区分研究观点与政策。",
+    "region": "中国香港",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "日本交易所集团 · JPX 工作论文",
+    "url": "https://www.jpx.co.jp/english/corporate/research-study/working-paper/",
+    "focus": "市场质量、暗池及期权尾部风险，留意日文原版。",
+    "region": "日本",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "美国证交会 · DERA 工作论文",
+    "url": "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/working-papers",
+    "focus": "订单、流动性和信息披露，另查正式监管决定。",
+    "region": "美国",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "Cboe · VIX 编制方法",
+    "url": "https://cdn.cboe.com/resources/indices/governance/Volatility_Index_Methodology_Cboe_Volatility_Index.pdf",
+    "focus": "查期权筛选、期限和报价口径，区分指数值和可交易价格。",
+    "region": "美国",
+    "frequency": "手查 · 每季"
+  },
+  {
+    "name": "欧洲证券及市场管理局 · 风险监测",
+    "url": "https://www.esma.europa.eu/esmas-activities/risk-analysis/risk-monitoring",
+    "focus": "欧洲市场风险报告和统计附件，核对统计窗口。",
+    "region": "欧洲",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "AFA · 历届年会",
+    "url": "https://afajof.org/past-meetings/",
+    "focus": "按议题找前沿金融研究，归档稿件可能已修订。",
+    "region": "国际会议",
+    "frequency": "手查 · 会后"
+  },
+  {
+    "name": "WFA · 年会",
+    "url": "https://westernfinance.org/conference/",
+    "focus": "追踪当届征稿与议程，入选后再查发表状态。",
+    "region": "国际会议",
+    "frequency": "手查 · 会期"
+  },
+  {
+    "name": "EFA · 欧洲金融协会年会",
+    "url": "https://www.efa-finance.org/efa-annual-meeting/",
+    "focus": "比较欧美市场与制度样本，各届材料开放程度不同。",
+    "region": "国际会议",
+    "frequency": "手查 · 会期"
+  },
+  {
+    "name": "SoFiE · 金融计量会议",
+    "url": "https://www.tilburguniversity.edu/research/institutes-research-groups-and-other-networks/sofie/sofie-conferences",
+    "focus": "高频、波动率及机器学习，查误差假设与小样本表现。",
+    "region": "国际会议",
+    "frequency": "手查 · 每季"
+  },
+  {
+    "name": "SIAM · 金融数学与工程会议",
+    "url": "https://fme.siag.siam.org/conferences/",
+    "focus": "数值定价、对冲与优化。摘要里的速度需同精度复核。",
+    "region": "国际会议",
+    "frequency": "手查 · 每季"
+  },
+  {
+    "name": "RFS · 数据编辑团队",
+    "url": "https://github.com/review-of-financial-studies",
+    "focus": "按论文找代码与核查报告，确认数据许可和豁免。",
+    "region": "复现资源",
+    "frequency": "手查 · 逐篇"
+  },
+  {
+    "name": "Open Source Asset Pricing",
+    "url": "https://www.openassetpricing.com/code/",
+    "focus": "查异象构造和修订，固定代码版本再对照收益。",
+    "region": "复现资源",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "JKP · 全球因子数据",
+    "url": "https://jkpfactors.com/data",
+    "focus": "跨市场分组与因子对照，个股层数据有访问条件。",
+    "region": "复现资源",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "Kenneth French · 数据库",
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+    "focus": "标准因子、组合与历史档案，留存下载版本。",
+    "region": "复现资源",
+    "frequency": "手查 · 每月"
+  },
+  {
+    "name": "QuantLib · 源码与版本",
+    "url": "https://www.quantlib.org/git.shtml",
+    "focus": "对照独立定价实现，先统一日历、曲线和引擎。",
+    "region": "复现资源",
+    "frequency": "手查 · 逐项"
+  }
+]
