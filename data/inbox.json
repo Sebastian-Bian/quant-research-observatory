@@ -1,224 +1,345 @@
 {
- "checked": "2026-12-29T12:52:14+00:00",
+ "checked": "2026-12-29T22:16:56+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 22
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 21
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 39
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 40
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 5
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 4
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 9
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 18
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 5
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 3
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 40
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 3
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 34
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 33
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 11
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
-   "count": 30
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
+   "count": 31
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 35
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 49
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-29T12:52:14+00:00",
-   "last": "2026-12-29T12:52:14+00:00",
+   "checked": "2026-12-29T22:16:56+00:00",
+   "last": "2026-12-29T22:16:56+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "deed10d727d41588e2",
+   "source": "MS",
+   "date": "2026-12-29",
+   "title": "Dynamic Risk Stratification and Precision Medicine: A Multi-Armed Bandit Approach to Cancer Treatment with Cytogenetic Information",
+   "url": "https://doi.org/10.1287/mnsc.2024.07381",
+   "authors": "Yingfei Wang, Hamed Mamani, David G. Coffey, Zhijin Zhou",
+   "doi": "10.1287/mnsc.2024.07381",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "贝叶斯方法"
+   ],
+   "hints": [
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "81b1523b60597bcf57",
+   "source": "OR",
+   "date": "2026-12-29",
+   "title": "Exploration Optimization for Dynamic Assortment Personalization Under Linear Preferences",
+   "url": "https://doi.org/10.1287/opre.2022.0205",
+   "authors": "Fernando Bernstein, Sajad Modaresi, Denis Sauré",
+   "doi": "10.1287/opre.2022.0205",
+   "topic": "计算与优化",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "校准",
+    "优化"
+   ],
+   "hints": [
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "0bd1e9980765540b4b",
+   "source": "JBES",
+   "date": "2026-12-29",
+   "title": "Dimension-Reduced Wald Tests for High-Dimensional Quantile Regression Models",
+   "url": "https://doi.org/10.1080/07350015.2026.2784946",
+   "authors": "Yakun Liang, Jiang Jiancheng, Jiang Xuejun",
+   "doi": "10.1080/07350015.2026.2784946",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "回归"
+   ],
+   "hints": [],
+   "priority": 4,
+   "abstract": false,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "eab4d1fcd6163b2db1",
+   "source": "FEDS",
+   "date": "2026-12-29",
+   "title": "FEDS Paper: Entrepreneurial Risk-Taking, Young Firm Dynamics, and Aggregate Implications",
+   "url": "https://www.federalreserve.gov/econres/feds/entrepreneurial-risk-taking-young-firm-dynamics-and-aggregate-implications.htm",
+   "authors": "",
+   "doi": "",
+   "topic": "期权与对冲",
+   "track": "Q",
+   "market": "美国",
+   "asset": "期权",
+   "methods": [
+    "校准"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "dc81640a04301061ec",
+   "source": "MS",
+   "date": "2026-12-29",
+   "title": "The Impact of Beliefs on Credit Markets: Evidence from Rating Agencies",
+   "url": "https://doi.org/10.1287/mnsc.2024.08847",
+   "authors": "Chen Wang, Gregory Weitzner",
+   "doi": "10.1287/mnsc.2024.08847",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "3b385df5da773c8901",
+   "source": "JBES",
+   "date": "2026-12-29",
+   "title": "Local Information for Global Network Estimation in Latent Space Models",
+   "url": "https://doi.org/10.1080/07350015.2026.2752982",
+   "authors": "Lijia Wang, Xiao Han, Yanhui Wu, Y. X. Rachel Wang",
+   "doi": "10.1080/07350015.2026.2752982",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "全球",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": false,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
   {
    "id": "054ae6f12e40643356",
    "source": "ECB",
@@ -240,6 +361,26 @@
    "seen": "2026-12-29T12:52:14+00:00"
   },
   {
+   "id": "f021b105aef7a2ee16",
+   "source": "MS",
+   "date": "2026-12-29",
+   "title": "Extracting Like There’s No Tomorrow: Policy Uncertainty, Firm Production, and Environmental Impact",
+   "url": "https://doi.org/10.1287/mnsc.2024.07354",
+   "authors": "Bin Li, Megan Zhang",
+   "doi": "10.1287/mnsc.2024.07354",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "商品",
+   "methods": [
+    "双重差分"
+   ],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
    "id": "457872112bca4d41af",
    "source": "BOJ",
    "date": "2026-12-29",
@@ -256,6 +397,78 @@
    "priority": 2,
    "abstract": false,
    "seen": "2026-12-29T03:05:30+00:00"
+  },
+  {
+   "id": "c26715b38f7d96f641",
+   "source": "JBES",
+   "date": "2026-12-29",
+   "title": "Robust inference for many restrictions via cross-fitting: Application to testing for peer effects",
+   "url": "https://doi.org/10.1080/07350015.2026.2783439",
+   "authors": "Yukitoshi Matsushita, Masaya Nishihata, Taisuke Otsu",
+   "doi": "10.1080/07350015.2026.2783439",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": false,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "5fbee0fb9dcba69dd0",
+   "source": "OR",
+   "date": "2026-12-29",
+   "title": "Bellman Optimality of Average-Reward Robust Markov Decision Processes with a Constant Gain",
+   "url": "https://doi.org/10.1287/opre.2025.2498",
+   "authors": "Shengbo Wang, Nian Si",
+   "doi": "10.1287/opre.2025.2498",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "489412f954ca18ca36",
+   "source": "MS",
+   "date": "2026-12-29",
+   "title": "Complex Innovation and the “Visible Hand”: The Role of Knowledge Interdependence in Employee Entrepreneurship",
+   "url": "https://doi.org/10.1287/mnsc.2023.02905",
+   "authors": "Yuheng Ding",
+   "doi": "10.1287/mnsc.2023.02905",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "01a425add06c2aa303",
+   "source": "MS",
+   "date": "2026-12-29",
+   "title": "Accountable Secrecy: The Appropriability of Process Innovation Under Public Scrutiny",
+   "url": "https://doi.org/10.1287/mnsc.2024.06060",
+   "authors": "Shirley Tang",
+   "doi": "10.1287/mnsc.2024.06060",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-29T22:16:56+00:00"
   },
   {
    "id": "f2c053eac692bd97ca",
@@ -7766,6 +7979,24 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "04b3b6ac2187eb7a2f",
+   "source": "JIMF",
+   "date": "2026-12",
+   "title": "Rare disaster concerns in green bond index returns prediction",
+   "url": "https://doi.org/10.1016/j.jimonfin.2026.103736",
+   "authors": "Zhen Cao, Xuewu Wang, Tianlu Yu, Qunzi Zhang",
+   "doi": "10.1016/j.jimonfin.2026.103736",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": false,
+   "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
    "id": "e5d58f62bed4123b7e",
    "source": "JAE",
    "date": "2026-12",
@@ -12119,26 +12350,6 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
-   "id": "81b1523b60597bcf57",
-   "source": "OR",
-   "date": "2026-11-16",
-   "title": "Exploration Optimization for Dynamic Assortment Personalization under Linear Preferences",
-   "url": "https://doi.org/10.1287/opre.2022.0205",
-   "authors": "Fernando G. Bernstein, Sajad Modaresi, Denis Saure",
-   "doi": "10.1287/opre.2022.0205",
-   "topic": "计算与优化",
-   "track": "交叉",
-   "market": "未识别",
-   "asset": "债券与利率",
-   "methods": [
-    "优化"
-   ],
-   "hints": [],
-   "priority": 4,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
    "id": "05c9ed298f713cc89b",
    "source": "RF",
    "date": "2026-11-14",
@@ -12472,24 +12683,6 @@
    "hints": [],
    "priority": 1,
    "abstract": false,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
-   "id": "5fbee0fb9dcba69dd0",
-   "source": "OR",
-   "date": "2026-11-11",
-   "title": "Bellman Optimality of Average-Reward Robust Markov Decision Processes with a Constant Gain",
-   "url": "https://doi.org/10.1287/opre.2025.2498",
-   "authors": "Shengbo Wang, Nian Si",
-   "doi": "10.1287/opre.2025.2498",
-   "topic": "其他研究",
-   "track": "待分",
-   "market": "未识别",
-   "asset": "未识别",
-   "methods": [],
-   "hints": [],
-   "priority": 1,
-   "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
@@ -15552,24 +15745,6 @@
    "hints": [],
    "priority": 3,
    "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
-   "id": "3b385df5da773c8901",
-   "source": "JBES",
-   "date": "2026-10-26",
-   "title": "Local Information for Global Network Estimation in Latent Space Models",
-   "url": "https://doi.org/10.1080/07350015.2026.2752982",
-   "authors": "Lijia Wang, Xiao Han, Yanhui Wu, Y. X. Rachel Wang",
-   "doi": "10.1080/07350015.2026.2752982",
-   "topic": "统计与机器学习",
-   "track": "交叉",
-   "market": "全球",
-   "asset": "未识别",
-   "methods": [],
-   "hints": [],
-   "priority": 3,
-   "abstract": false,
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
