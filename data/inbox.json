@@ -1,220 +1,220 @@
 {
- "checked": "2026-12-30T16:59:25+00:00",
+ "checked": "2026-12-30T22:16:33+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 21
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 3
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 8
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 17
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
-   "count": 3
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
+   "count": 4
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 39
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 3
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 33
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 11
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 31
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 36
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 49
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-30T16:59:25+00:00",
-   "last": "2026-12-30T16:59:25+00:00",
+   "checked": "2026-12-30T22:16:33+00:00",
+   "last": "2026-12-30T22:16:33+00:00",
    "count": 1
   }
  },
@@ -243,6 +243,29 @@
    "seen": "2026-12-30T16:59:25+00:00"
   },
   {
+   "id": "663184814a3637cf59",
+   "source": "OR",
+   "date": "2026-12-30",
+   "title": "Democratizing Optimization with Generative AI",
+   "url": "https://doi.org/10.1287/opre.2025.2412",
+   "authors": "David Simchi-Levi, Tinglong Dai, Ishai Menache, Michelle Xiao Wu",
+   "doi": "10.1287/opre.2025.2412",
+   "topic": "计算与优化",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "语言模型",
+    "优化"
+   ],
+   "hints": [
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
    "id": "adc42c7245c8e8ce72",
    "source": "OR",
    "date": "2026-12-30",
@@ -261,6 +284,65 @@
    "priority": 4,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "9d1e922a96394c9314",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "Nonstationary Bandit Learning via Predictive Sampling",
+   "url": "https://doi.org/10.1287/mnsc.2023.00717",
+   "authors": "Yueyang Liu, Xu Kuang, Benjamin Van Roy",
+   "doi": "10.1287/mnsc.2023.00717",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "贝叶斯方法",
+    "数值模拟"
+   ],
+   "hints": [],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
+   "id": "99f9e48c9b93fd6dff",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "When Perceived Empathy Sells: Multimodal Evidence from TikTok Influencers",
+   "url": "https://doi.org/10.1287/mnsc.2026.00578",
+   "authors": "Xueming Luo, Jonah Berger, Zheng Fang, Ziyao Huang",
+   "doi": "10.1287/mnsc.2026.00578",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "中国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [
+    "基准"
+   ],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
+   "id": "c6ad8311f1d3502914",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "The Impact of Information-Granularity and Prioritization on Patients’ Care Modality Choices",
+   "url": "https://doi.org/10.1287/mnsc.2024.05550",
+   "authors": "Lin Zang, Yue Hu, Ricky Roet-Green, Shujing Sun",
+   "doi": "10.1287/mnsc.2024.05550",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
   },
   {
    "id": "b68c224d1b0c806233",
@@ -317,6 +399,24 @@
    "seen": "2026-12-30T16:59:25+00:00"
   },
   {
+   "id": "e070db24d0d164435d",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "Market Efficiency When Machines Access Information",
+   "url": "https://doi.org/10.1287/mnsc.2025.00442",
+   "authors": "Leonidas G. Barbopoulos, Rui Dai, Tālis J. Putniņš, Anthony Saunders",
+   "doi": "10.1287/mnsc.2025.00442",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
    "id": "9032cb40a4fad8bfd1",
    "source": "OR",
    "date": "2026-12-30",
@@ -333,6 +433,42 @@
    "priority": 1,
    "abstract": true,
    "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "853ca60e8e8d2e1d3e",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "Pricing and Informality: Evidence from Energy Theft in Brazil",
+   "url": "https://doi.org/10.1287/mnsc.2025.00490",
+   "authors": "Davi Resende, Gabriel Richter, Marcelo Sant’Anna, André Trindade",
+   "doi": "10.1287/mnsc.2025.00490",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "商品",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
+   "id": "23a8b4e45572daa4c2",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "The Role of Top Managers in the Public Sector: Evidence from the English NHS",
+   "url": "https://doi.org/10.1287/mnsc.2025.00340",
+   "authors": "Katharina Janke, Carol Propper, Raffaella Sadun",
+   "doi": "10.1287/mnsc.2025.00340",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-30T22:16:33+00:00"
   },
   {
    "id": "09e1ca3a7d622057a5",
@@ -7389,6 +7525,26 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "949ad9cf746a82f948",
+   "source": "PBFJ",
+   "date": "2026-12",
+   "title": "Research on the systemic risk transmission warning of small and medium-sized financial institutions through online public opinion propagation based on large language models",
+   "url": "https://doi.org/10.1016/j.pacfin.2026.103489",
+   "authors": "Min Liu, Xiyi Li, Yushuai Wang",
+   "doi": "10.1016/j.pacfin.2026.103489",
+   "topic": "风险与波动",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "语言模型"
+   ],
+   "hints": [],
+   "priority": 4,
+   "abstract": false,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
    "id": "835e770094b7abbb44",
    "source": "IRFA",
    "date": "2026-12",
@@ -8779,6 +8935,24 @@
    "seen": "2026-12-26T06:05:37+00:00"
   },
   {
+   "id": "fb269d987511ef17d7",
+   "source": "JIMF",
+   "date": "2026-12",
+   "title": "Greenwashing game: when government green procurement meets media-experienced executives",
+   "url": "https://doi.org/10.1016/j.jimonfin.2026.103738",
+   "authors": "Dongyang Zhang, Dingchuan Bai, Samuel A. Vigne, Rui Guo",
+   "doi": "10.1016/j.jimonfin.2026.103738",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": false,
+   "seen": "2026-12-30T22:16:33+00:00"
+  },
+  {
    "id": "f747ab307cbfa722c7",
    "source": "JAE",
    "date": "2026-12",
@@ -9281,6 +9455,24 @@
    "priority": 1,
    "abstract": false,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "884be9081c145ce653",
+   "source": "JIMF",
+   "date": "2026-12",
+   "title": "Burning the midnight oil: U.S. export controls and the rat race of Chinese firms",
+   "url": "https://doi.org/10.1016/j.jimonfin.2026.103741",
+   "authors": "Kai Wang, Qiao Luan, Beibei Hu",
+   "doi": "10.1016/j.jimonfin.2026.103741",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "中国",
+   "asset": "商品",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": false,
+   "seen": "2026-12-30T22:16:33+00:00"
   },
   {
    "id": "820d9b686732609d40",
@@ -13833,26 +14025,6 @@
     "稳健性"
    ],
    "priority": 5,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
-   "id": "663184814a3637cf59",
-   "source": "OR",
-   "date": "2026-11-03",
-   "title": "Democratizing Optimization with Generative AI",
-   "url": "https://doi.org/10.1287/opre.2025.2412",
-   "authors": "David Simchi-Levi, Tinglong Dai, Ishai Menache, Michelle Xiao Wu",
-   "doi": "10.1287/opre.2025.2412",
-   "topic": "计算与优化",
-   "track": "交叉",
-   "market": "未识别",
-   "asset": "未识别",
-   "methods": [
-    "优化"
-   ],
-   "hints": [],
-   "priority": 4,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
