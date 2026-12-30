@@ -1,224 +1,339 @@
 {
- "checked": "2026-12-30T06:54:25+00:00",
+ "checked": "2026-12-30T16:59:25+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 21
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
-   "count": 4
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
+   "count": 3
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
-   "count": 9
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
+   "count": 8
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 17
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 3
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
-   "count": 40
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
+   "count": 39
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 3
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 33
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 11
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 31
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
-   "count": 35
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
+   "count": 36
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 49
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-30T06:54:25+00:00",
-   "last": "2026-12-30T06:54:25+00:00",
+   "checked": "2026-12-30T16:59:25+00:00",
+   "last": "2026-12-30T16:59:25+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "f3bccb494ceb014bf8",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+   "url": "https://doi.org/10.1287/mnsc.2025.05068",
+   "authors": "Barış Ata, Wouter J. E. C. van Eekelen, Yuan Zhong",
+   "doi": "10.1287/mnsc.2025.05068",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "股票",
+   "methods": [
+    "神经网络",
+    "数值模拟"
+   ],
+   "hints": [
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "adc42c7245c8e8ce72",
+   "source": "OR",
+   "date": "2026-12-30",
+   "title": "Restaurant Density and Delivery Speed in Food Delivery Platforms",
+   "url": "https://doi.org/10.1287/opre.2025.2299",
+   "authors": "Wenchang Zhang, Zhanzhi Zheng, Ruomeng Cui",
+   "doi": "10.1287/opre.2025.2299",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "中国",
+   "asset": "债券与利率",
+   "methods": [
+    "数值模拟"
+   ],
+   "hints": [],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "b68c224d1b0c806233",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "A Tale of Two Anomalies: The Implications of Investor Attention for Price and Earnings Momentum",
+   "url": "https://doi.org/10.1287/mnsc.2025.00836",
+   "authors": "Kewei Hou, Roger K. Loh, Lin Peng, Wei Xiong",
+   "doi": "10.1287/mnsc.2025.00836",
+   "topic": "截面与因子",
+   "track": "P",
+   "market": "未识别",
+   "asset": "股票",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "74959cd68e426dd922",
+   "source": "MS",
+   "date": "2026-12-30",
+   "title": "Bargaining Power in the Market for Ideas",
+   "url": "https://doi.org/10.1287/mnsc.2024.07459",
+   "authors": "Li Guo, Yang Yu",
+   "doi": "10.1287/mnsc.2024.07459",
+   "topic": "截面与因子",
+   "track": "P",
+   "market": "中国",
+   "asset": "股票",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "085411cf8e8f85b549",
+   "source": "ECB",
+   "date": "2026-12-30",
+   "title": "Ample reserves for whom? The role of foreign banks in U.S. Monetary policy implementation",
+   "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf",
+   "authors": "",
+   "doi": "",
+   "topic": "跨市场与宏观",
+   "track": "P",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "9032cb40a4fad8bfd1",
+   "source": "OR",
+   "date": "2026-12-30",
+   "title": "Achieving Coordination in Non-Cooperative Joint Replenishment Games",
+   "url": "https://doi.org/10.1287/opre.2025.1871",
+   "authors": "Junjie Luo, Changjun Wang",
+   "doi": "10.1287/opre.2025.1871",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [],
+   "hints": [],
+   "priority": 1,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
+  },
   {
    "id": "09e1ca3a7d622057a5",
    "source": "BOJ",
@@ -304,6 +419,28 @@
    "priority": 5,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "75ce017f3b61834eb6",
+   "source": "MF",
+   "date": "2026-12-29",
+   "title": "Dynamic and Static Fund Separations and Their Stability for Long‐Term Optimal Investments",
+   "url": "https://doi.org/10.1111/mafi.70076",
+   "authors": "Heejun Yeo, Hyungbin Park",
+   "doi": "10.1111/mafi.70076",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "基金",
+   "methods": [],
+   "hints": [
+    "实证",
+    "基准",
+    "收敛"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-30T16:59:25+00:00"
   },
   {
    "id": "446498bd909e473830",
@@ -8005,9 +8142,9 @@
    "id": "6792f564f1d2ab9fca",
    "source": "JAE",
    "date": "2026-12",
-   "title": "Alternative Data and Internal Forecasting: Nighttime Satellite Imagery and Management Forecast Errors for International Operations",
+   "title": "Alternative data and internal forecasting: Nighttime satellite imagery and management forecast errors for international operations",
    "url": "https://doi.org/10.1016/j.jacceco.2026.101970",
-   "authors": "Pu Gu, Lian Fen Lee, Alvis Lo",
+   "authors": "Pu Gu, Lian Fen Lee, Alvis K. Lo",
    "doi": "10.1016/j.jacceco.2026.101970",
    "topic": "统计与机器学习",
    "track": "交叉",
@@ -8110,6 +8247,24 @@
    "priority": 3,
    "abstract": false,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "40cfd17b2b89964f4b",
+   "source": "IJF",
+   "date": "2026-12",
+   "title": "Corrected forecast combinations",
+   "url": "https://doi.org/10.1016/j.ijforecast.2026.12.004",
+   "authors": "Chu-An Liu, Andrey L. Vasnev",
+   "doi": "10.1016/j.ijforecast.2026.12.004",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": false,
+   "seen": "2026-12-30T16:59:25+00:00"
   },
   {
    "id": "3a0afea33a4df71c67",
@@ -13873,29 +14028,6 @@
     "稳健性"
    ],
    "priority": 6,
-   "abstract": true,
-   "seen": "2026-12-26T06:05:37+00:00"
-  },
-  {
-   "id": "adc42c7245c8e8ce72",
-   "source": "OR",
-   "date": "2026-11-02",
-   "title": "Restaurant Density and Delivery Speed in Food Delivery Platforms",
-   "url": "https://doi.org/10.1287/opre.2025.2299",
-   "authors": "Wenchang Zhang, Zhanzhi Zheng, Ruomeng Cui",
-   "doi": "10.1287/opre.2025.2299",
-   "topic": "统计与机器学习",
-   "track": "交叉",
-   "market": "中国",
-   "asset": "未识别",
-   "methods": [
-    "工具变量",
-    "数值模拟"
-   ],
-   "hints": [
-    "实证"
-   ],
-   "priority": 5,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
   },
