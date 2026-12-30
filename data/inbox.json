@@ -1,224 +1,242 @@
 {
- "checked": "2026-12-29T22:16:56+00:00",
+ "checked": "2026-12-30T06:54:25+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 21
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 4
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 9
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
-   "count": 18
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
+   "count": 17
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 3
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 40
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 3
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 33
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 11
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 31
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 35
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 49
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-29T22:16:56+00:00",
-   "last": "2026-12-29T22:16:56+00:00",
+   "checked": "2026-12-30T06:54:25+00:00",
+   "last": "2026-12-30T06:54:25+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "09e1ca3a7d622057a5",
+   "source": "BOJ",
+   "date": "2026-12-30",
+   "title": "Payment and Settlement Statistics (Nov.)",
+   "url": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+   "authors": "",
+   "doi": "",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "日本",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 0,
+   "abstract": false,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
   {
    "id": "deed10d727d41588e2",
    "source": "MS",
@@ -242,6 +260,29 @@
    "seen": "2026-12-29T22:16:56+00:00"
   },
   {
+   "id": "b36b9e6f9b92a2e345",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+   "url": "https://arxiv.org/abs/2612.46405v1",
+   "authors": "Mehdi Borjkhani, Hadi Borjkhani, Paolo Giudici",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [
+    "神经网络"
+   ],
+   "hints": [
+    "稳健性",
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "81b1523b60597bcf57",
    "source": "OR",
    "date": "2026-12-29",
@@ -263,6 +304,73 @@
    "priority": 5,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "446498bd909e473830",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+   "url": "https://arxiv.org/abs/2612.47177v1",
+   "authors": "Anastasis Kratsios, Chong Liu, Giulia Livieri, Philipp Schmocker",
+   "doi": "",
+   "topic": "计算与优化",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "强化学习",
+    "随机控制",
+    "优化"
+   ],
+   "hints": [
+    "基准",
+    "收敛"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
+   "id": "e9714e9b487a615058",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+   "url": "https://arxiv.org/abs/2612.46849v1",
+   "authors": "Alejandro Rodriguez Dominguez, Miquel Noguer i Alonso",
+   "doi": "",
+   "topic": "截面与因子",
+   "track": "P",
+   "market": "未识别",
+   "asset": "外汇",
+   "methods": [
+    "数值模拟"
+   ],
+   "hints": [
+    "样本外"
+   ],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
+   "id": "1cdc694f23dacdef59",
+   "source": "MF",
+   "date": "2026-12-29",
+   "title": "Optimal Control of the Ethena Yield‐Bearing Stablecoin",
+   "url": "https://doi.org/10.1111/mafi.70074",
+   "authors": "Matthew Lorig",
+   "doi": "10.1111/mafi.70074",
+   "topic": "跨市场与宏观",
+   "track": "P",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [
+    "随机控制"
+   ],
+   "hints": [],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "0bd1e9980765540b4b",
@@ -323,6 +431,66 @@
    "seen": "2026-12-29T22:16:56+00:00"
   },
   {
+   "id": "a8c5849f46f0a71b2a",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack",
+   "url": "https://arxiv.org/abs/2612.46032v1",
+   "authors": "Ariah Klages-Mundt, Zhimeng Yang",
+   "doi": "",
+   "topic": "执行与微观结构",
+   "track": "P",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [
+    "数值模拟"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
+   "id": "6a50c808dd140ac53f",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+   "url": "https://arxiv.org/abs/2612.47039v1",
+   "authors": "Anubhav Pandey",
+   "doi": "",
+   "topic": "执行与微观结构",
+   "track": "P",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "订单簿"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
+   "id": "5933658875dc227eb4",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+   "url": "https://arxiv.org/abs/2612.45911v1",
+   "authors": "Yuxuan Zhao, Sijia Chen",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "语言模型"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "3b385df5da773c8901",
    "source": "JBES",
    "date": "2026-12-29",
@@ -381,6 +549,24 @@
    "seen": "2026-12-29T22:16:56+00:00"
   },
   {
+   "id": "556819ece7ca9de9a8",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
+   "url": "https://arxiv.org/abs/2612.46322v1",
+   "authors": "Vivek Vaghela, Mukesh Tiwari",
+   "doi": "",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "457872112bca4d41af",
    "source": "BOJ",
    "date": "2026-12-29",
@@ -397,6 +583,24 @@
    "priority": 2,
    "abstract": false,
    "seen": "2026-12-29T03:05:30+00:00"
+  },
+  {
+   "id": "43dd2f4c9890836d0a",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+   "url": "https://arxiv.org/abs/2612.46667v1",
+   "authors": "Sebastian Erhardt",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "美国",
+   "asset": "股票",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "c26715b38f7d96f641",
@@ -469,6 +673,24 @@
    "priority": 1,
    "abstract": true,
    "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "664dcbe8a6d170efba",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
+   "url": "https://arxiv.org/abs/2612.46208v1",
+   "authors": "Hansjoerg Albrecher, Bernardo D'Auria, Nora Muler",
+   "doi": "",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 0,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "f2c053eac692bd97ca",
@@ -579,6 +801,27 @@
    "seen": "2026-12-28T19:17:02+00:00"
   },
   {
+   "id": "eab66c8fe6ddafe6e4",
+   "source": "arXiv",
+   "date": "2026-12-28",
+   "title": "Émery generative adversarial networks",
+   "url": "https://arxiv.org/abs/2612.44938v1",
+   "authors": "Aleksandar Arandjelović",
+   "doi": "",
+   "topic": "期权与对冲",
+   "track": "Q",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "神经网络",
+    "优化"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "d6a02f1c74381bb24a",
    "source": "MS",
    "date": "2026-12-28",
@@ -673,6 +916,24 @@
    "seen": "2026-12-28T19:17:02+00:00"
   },
   {
+   "id": "b415aadd1eea6d01cf",
+   "source": "arXiv",
+   "date": "2026-12-28",
+   "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+   "url": "https://arxiv.org/abs/2612.45624v1",
+   "authors": "Zhengpu Zhao",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "6f55fc6127b9f786ce",
    "source": "arXiv",
    "date": "2026-12-28",
@@ -709,6 +970,24 @@
    "seen": "2026-12-28T07:02:46+00:00"
   },
   {
+   "id": "50a2b0e76a33ba31eb",
+   "source": "arXiv",
+   "date": "2026-12-28",
+   "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+   "url": "https://arxiv.org/abs/2612.45625v1",
+   "authors": "Zhengpu Zhao",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "6adde819a7de781507",
    "source": "MS",
    "date": "2026-12-28",
@@ -743,6 +1022,24 @@
    "priority": 1,
    "abstract": true,
    "seen": "2026-12-28T19:17:02+00:00"
+  },
+  {
+   "id": "f9bc4547368e62ede9",
+   "source": "arXiv",
+   "date": "2026-12-28",
+   "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
+   "url": "https://arxiv.org/abs/2612.45670v1",
+   "authors": "Jodi Durst, Jeremy Blackburn",
+   "doi": "",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 0,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "9b015ee1ea1dd945a4",
@@ -931,8 +1228,8 @@
    "source": "arXiv",
    "date": "2026-12-26",
    "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
-   "url": "https://arxiv.org/abs/2612.42836v1",
-   "authors": "Alejandro Rodriguez Dominguez",
+   "url": "https://arxiv.org/abs/2612.42836v2",
+   "authors": "Om Hari Yadav, Alejandro Rodriguez Dominguez",
    "doi": "",
    "topic": "统计与机器学习",
    "track": "交叉",
@@ -7631,6 +7928,24 @@
    "priority": 3,
    "abstract": false,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "6943da0bd2117797ee",
+   "source": "JIMF",
+   "date": "2026-12",
+   "title": "Global spillovers of U.S. tariffs and trade policy uncertainty: evidence from a global VAR approach",
+   "url": "https://doi.org/10.1016/j.jimonfin.2026.103734",
+   "authors": "Snezana Eminidou, Andreas Savvides",
+   "doi": "10.1016/j.jimonfin.2026.103734",
+   "topic": "跨市场与宏观",
+   "track": "P",
+   "market": "美国",
+   "asset": "未识别",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": false,
+   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "692f779f09ab303048",
