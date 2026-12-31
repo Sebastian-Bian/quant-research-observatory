@@ -1,224 +1,246 @@
 {
- "checked": "2026-12-30T22:16:33+00:00",
+ "checked": "2026-12-31T06:56:32+00:00",
  "health": {
   "JF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 33
   },
   "JFE": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 21
   },
   "RFS": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 39
   },
   "RF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "JFQA": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "JFM": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 21
   },
   "JFEc": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "JoE": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 30
   },
   "JBES": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "MS": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "OR": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 39
   },
   "QF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "MF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 36
   },
   "FS": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "SIFIN": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 40
   },
   "JBF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
-   "count": 3
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
+   "count": 2
   },
   "JIMF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 8
   },
   "JFMk": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 34
   },
   "JEF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 17
   },
   "JAE": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 30
   },
   "PBFJ": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
-   "count": 4
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
+   "count": 5
   },
   "CFR": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
-   "count": 39
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
+   "count": 40
   },
   "IRFA": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 3
   },
   "JCF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 33
   },
   "JEDC": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 11
   },
   "JFI": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
-   "count": 31
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
+   "count": 30
   },
   "IJF": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 36
   },
   "JRM": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 34
   },
   "NBER": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 100
   },
   "BIS": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 25
   },
   "ECB": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 15
   },
   "FEDS": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 15
   },
   "BOJ": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 49
   },
   "arXiv": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 100
   },
   "HKEX": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 50
   },
   "RBA": {
    "ok": true,
-   "checked": "2026-12-30T22:16:33+00:00",
-   "last": "2026-12-30T22:16:33+00:00",
+   "checked": "2026-12-31T06:56:32+00:00",
+   "last": "2026-12-31T06:56:32+00:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "d0a8a0fcaf3da653b2",
+   "source": "CFR",
+   "date": "2026-12-31",
+   "title": "Bond convexity and expected returns: a pricing puzzle",
+   "url": "https://doi.org/10.1108/cfri-07-2026-0695",
+   "authors": "Xin Li, Yuan Tian, Wenfeng Wu, Tong Yu",
+   "doi": "10.1108/cfri-07-2026-0695",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [
+    "回归"
+   ],
+   "hints": [
+    "样本外"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
   {
    "id": "f3bccb494ceb014bf8",
    "source": "MS",
@@ -264,6 +286,30 @@
    "priority": 5,
    "abstract": true,
    "seen": "2026-12-26T06:05:37+00:00"
+  },
+  {
+   "id": "29d33b2d630d9f4561",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+   "url": "https://arxiv.org/abs/2612.48738v1",
+   "authors": "Eghbal Rahimikia, Kai Zhang, Ser-Huang Poon",
+   "doi": "",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [
+    "语言模型",
+    "回归"
+   ],
+   "hints": [
+    "实证",
+    "基准"
+   ],
+   "priority": 5,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
   },
   {
    "id": "adc42c7245c8e8ce72",
@@ -327,6 +373,28 @@
    "seen": "2026-12-30T22:16:33+00:00"
   },
   {
+   "id": "16394db30e6ff798bd",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+   "url": "https://arxiv.org/abs/2612.48842v1",
+   "authors": "Vassilis Polimenis",
+   "doi": "",
+   "topic": "截面与因子",
+   "track": "P",
+   "market": "美国",
+   "asset": "股票",
+   "methods": [
+    "回归"
+   ],
+   "hints": [
+    "基准"
+   ],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
    "id": "c6ad8311f1d3502914",
    "source": "MS",
    "date": "2026-12-30",
@@ -363,6 +431,26 @@
    "seen": "2026-12-30T16:59:25+00:00"
   },
   {
+   "id": "a7df2650ad578e6ee3",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "The Price of Protection Against Adverse Residual Correlations",
+   "url": "https://arxiv.org/abs/2612.47527v1",
+   "authors": "William S. Smyth",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "美国",
+   "asset": "股票",
+   "methods": [
+    "优化"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
    "id": "74959cd68e426dd922",
    "source": "MS",
    "date": "2026-12-30",
@@ -379,6 +467,82 @@
    "priority": 3,
    "abstract": true,
    "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "3a259c028c39e7b2f5",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "Interest-rate sensitivities of extrapolated discount curves",
+   "url": "https://arxiv.org/abs/2612.47514v1",
+   "authors": "Damir Filipovic, Joshua Hayes, Tsunehiro Tsujimoto",
+   "doi": "",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "欧洲",
+   "asset": "债券与利率",
+   "methods": [],
+   "hints": [
+    "收敛"
+   ],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
+   "id": "12de20fd08fa8cc55a",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
+   "url": "https://arxiv.org/abs/2612.48777v1",
+   "authors": "Agus Sudjianto, Aijun Zhang",
+   "doi": "",
+   "topic": "风险与波动",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "回归"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
+   "id": "e90c8dd9d2ac823530",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "Does the Same Rating Curve Fit Guaranteed Bonds? Official Fair Yields and Bank Guarantees in Taiwan",
+   "url": "https://arxiv.org/abs/2612.48816v1",
+   "authors": "Ming-Fong Sie",
+   "doi": "",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "债券与利率",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
+   "id": "526e1314c781eb442a",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "Swing options under waiting constraints",
+   "url": "https://arxiv.org/abs/2612.48194v1",
+   "authors": "Mustapha Regragui, Michèle Vanmaele, Fred Espen Benth",
+   "doi": "",
+   "topic": "期权与对冲",
+   "track": "Q",
+   "market": "未识别",
+   "asset": "期权",
+   "methods": [],
+   "hints": [],
+   "priority": 2,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
   },
   {
    "id": "085411cf8e8f85b549",
@@ -471,6 +635,24 @@
    "seen": "2026-12-30T22:16:33+00:00"
   },
   {
+   "id": "575bf24e9c9a764d84",
+   "source": "arXiv",
+   "date": "2026-12-30",
+   "title": "The fuzzy core and lifted pricing of defaultable insurance",
+   "url": "https://arxiv.org/abs/2612.48160v1",
+   "authors": "Stephen J. Mildenhall",
+   "doi": "",
+   "topic": "其他研究",
+   "track": "待分",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [],
+   "hints": [],
+   "priority": 0,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
+  },
+  {
    "id": "09e1ca3a7d622057a5",
    "source": "BOJ",
    "date": "2026-12-30",
@@ -509,29 +691,6 @@
    "priority": 5,
    "abstract": true,
    "seen": "2026-12-29T22:16:56+00:00"
-  },
-  {
-   "id": "b36b9e6f9b92a2e345",
-   "source": "arXiv",
-   "date": "2026-12-29",
-   "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
-   "url": "https://arxiv.org/abs/2612.46405v1",
-   "authors": "Mehdi Borjkhani, Hadi Borjkhani, Paolo Giudici",
-   "doi": "",
-   "topic": "组合与配置",
-   "track": "P",
-   "market": "未识别",
-   "asset": "信用",
-   "methods": [
-    "神经网络"
-   ],
-   "hints": [
-    "稳健性",
-    "基准"
-   ],
-   "priority": 5,
-   "abstract": true,
-   "seen": "2026-12-30T06:54:25+00:00"
   },
   {
    "id": "81b1523b60597bcf57",
@@ -626,6 +785,28 @@
    "seen": "2026-12-30T06:54:25+00:00"
   },
   {
+   "id": "b36b9e6f9b92a2e345",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
+   "url": "https://arxiv.org/abs/2612.46405v2",
+   "authors": "Mehdi Borjkhani, Hadi Borjkhani, Paolo Giudici",
+   "doi": "",
+   "topic": "组合与配置",
+   "track": "P",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [
+    "神经网络"
+   ],
+   "hints": [
+    "稳健性"
+   ],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
    "id": "1cdc694f23dacdef59",
    "source": "MF",
    "date": "2026-12-29",
@@ -664,6 +845,28 @@
    "priority": 4,
    "abstract": false,
    "seen": "2026-12-29T22:16:56+00:00"
+  },
+  {
+   "id": "0912f1ac6b60a9a1f4",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "A Hilbert space perspective on the virtue of complexity in return prediction",
+   "url": "https://arxiv.org/abs/2612.47386v1",
+   "authors": "Philipp Doersek",
+   "doi": "",
+   "topic": "统计与机器学习",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "未识别",
+   "methods": [
+    "回归"
+   ],
+   "hints": [
+    "实证"
+   ],
+   "priority": 4,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
   },
   {
    "id": "eab4d1fcd6163b2db1",
@@ -722,6 +925,26 @@
    "priority": 3,
    "abstract": true,
    "seen": "2026-12-30T06:54:25+00:00"
+  },
+  {
+   "id": "8fa82e27e8e908b9b2",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+   "url": "https://arxiv.org/abs/2612.47398v1",
+   "authors": "Abhinav Arora, Nandan Seth, Min Heo, Neisarg Dave",
+   "doi": "",
+   "topic": "期权与对冲",
+   "track": "Q",
+   "market": "未识别",
+   "asset": "期权",
+   "methods": [
+    "语言模型"
+   ],
+   "hints": [],
+   "priority": 3,
+   "abstract": true,
+   "seen": "2026-12-31T06:56:32+00:00"
   },
   {
    "id": "6a50c808dd140ac53f",
@@ -826,7 +1049,7 @@
    "source": "arXiv",
    "date": "2026-12-29",
    "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
-   "url": "https://arxiv.org/abs/2612.46322v1",
+   "url": "https://arxiv.org/abs/2612.46322v2",
    "authors": "Vivek Vaghela, Mukesh Tiwari",
    "doi": "",
    "topic": "统计与机器学习",
@@ -8421,6 +8644,24 @@
    "priority": 3,
    "abstract": false,
    "seen": "2026-12-30T16:59:25+00:00"
+  },
+  {
+   "id": "3a10f39e03b674d139",
+   "source": "PBFJ",
+   "date": "2026-12",
+   "title": "Government data openness, debt financing costs, and corporate credit risk",
+   "url": "https://doi.org/10.1016/j.pacfin.2026.103484",
+   "authors": "Rongda Chen, Miaosen Cui, Wenhao Xiao, Jianping Li, Chenglu Jin, Leyi Chen",
+   "doi": "10.1016/j.pacfin.2026.103484",
+   "topic": "利率与信用",
+   "track": "交叉",
+   "market": "未识别",
+   "asset": "信用",
+   "methods": [],
+   "hints": [],
+   "priority": 3,
+   "abstract": false,
+   "seen": "2026-12-31T06:56:32+00:00"
   },
   {
    "id": "3a0afea33a4df71c67",
